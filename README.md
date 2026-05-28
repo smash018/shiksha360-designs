@@ -202,3 +202,5 @@ Default card: `--paper-0` background, 10px radius, `--shadow-1`, 24px padding. O
 | **Staff** | `#f6f5f0` (paper) | `--accent-ink` | `lucide:clipboard-list` | dense, utility-driven, grids + workflows |
 
 Persona is communicated through layout density and surface tone — never through hue. There is **one** accent color across all three.
+#   s h i k s h a 3 6 0 - d e s i g n s  
+ 
