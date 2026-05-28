@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Shiksha360 — Responsive Showcase</title>
+<link rel="stylesheet" href="../../colors_and_type.css"/>
+<style>
+  html, body { background: #efeeea; min-height: 100vh; }
+  body { padding: 48px 32px 64px; font-family: var(--font-body); color: var(--fg-1); }
+  .header { max-width: 1640px; margin: 0 auto 40px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+  .header .title { font-family: var(--font-display); font-weight: 700; font-size: 36px; letter-spacing: -0.02em; margin: 0; color: var(--ink-900); }
+  .header .sub { font-size: 14px; color: var(--fg-3); margin-top: 6px; }
+  .header .legend { display: flex; gap: 18px; font-size: 11px; color: var(--fg-3); letter-spacing: 0.06em; text-transform: uppercase; }
+  .legend .dot { width: 8px; height: 8px; background: var(--ink-900); display: inline-block; margin-right: 6px; vertical-align: middle; }
+  .row { max-width: 1640px; margin: 0 auto; display: grid; grid-template-columns: 380px 820px 1fr; gap: 28px; align-items: flex-start; }
+  .device { display: flex; flex-direction: column; gap: 16px; }
+  .device .label { display: flex; align-items: center; justify-content: space-between; font-family: var(--font-display); font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-900); }
+  .device .label .size { color: var(--fg-3); font-weight: 500; letter-spacing: 0.06em; font-family: var(--font-mono); font-size: 11px; text-transform: lowercase; }
+  .device .label .corner { width: 6px; height: 6px; background: var(--ink-900); display: inline-block; }
+  .mobile { width: 360px; background: var(--ink-900); padding: 12px; border-radius: 44px; box-shadow: 0 24px 48px rgba(26,26,29,0.18), 0 8px 16px rgba(26,26,29,0.08); position: relative; }
+  .mobile::before { content: ''; position: absolute; top: 24px; left: 50%; transform: translateX(-50%); width: 100px; height: 30px; background: var(--ink-900); border-radius: 999px; z-index: 2; }
+  .mobile iframe { width: 336px; height: 728px; border: 0; border-radius: 32px; background: var(--paper-50); display: block; }
+  .tablet { width: 820px; background: var(--ink-900); padding: 14px; border-radius: 24px; box-shadow: 0 24px 48px rgba(26,26,29,0.18), 0 8px 16px rgba(26,26,29,0.08); }
+  .tablet iframe { width: 792px; height: 1080px; border: 0; border-radius: 12px; background: var(--paper-50); display: block; }
+  .desktop { background: var(--paper-0); border: 1px solid var(--ink-200); box-shadow: 0 24px 48px rgba(26,26,29,0.10), 0 8px 16px rgba(26,26,29,0.05); border-radius: 6px; overflow: hidden; }
+  .desktop .chrome { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--paper-50); border-bottom: 1px solid var(--ink-100); }
+  .desktop .chrome .dot { width: 11px; height: 11px; border-radius: 999px; background: var(--ink-200); }
+  .desktop .chrome .url { flex: 1; margin: 0 14px; padding: 5px 12px; background: var(--paper-0); border: 1px solid var(--ink-100); font-size: 11px; color: var(--fg-3); font-family: var(--font-mono); border-radius: 4px; }
+  .desktop iframe { width: 100%; height: 920px; border: 0; background: var(--paper-50); display: block; }
+  .notes { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; padding: 14px 16px; background: var(--paper-0); border: 1px solid var(--ink-200); border-radius: 3px; }
+  .notes .nh { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 4px; }
+  .notes li { font-size: 12px; color: var(--fg-2); padding: 3px 0; }
+  .notes ul { margin: 0; padding-left: 16px; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1 class="title">shiksha360 · responsive</h1>
+      <div class="sub">same code, three viewports — mobile (360px) · tablet (820px) · desktop (1240px+)</div>
+    </div>
+    <div class="legend">
+      <span><span class="dot"></span>fluid layout</span>
+      <span><span class="dot"></span>mobile-first nav</span>
+      <span><span class="dot"></span>stacks at ≤ 720px</span>
+    </div>
+  </div>
+  <div class="row">
+    <div class="device">
+      <div class="label"><span><span class="corner"></span>&nbsp;&nbsp;mobile</span><span class="size">360 × 728</span></div>
+      <div class="mobile"><iframe src="index.html" title="mobile preview"></iframe></div>
+      <div class="notes">
+        <div class="nh">mobile layout shifts</div>
+        <ul>
+          <li>brand + hamburger only in nav; full menu opens below</li>
+          <li>hero text + preview cards stack vertically</li>
+          <li>CTAs become full-width</li>
+          <li>persona frame: single column, 2×2 sub-feature grid</li>
+          <li>pillars + footer stack</li>
+        </ul>
+      </div>
+    </div>
+    <div class="device">
+      <div class="label"><span><span class="corner"></span>&nbsp;&nbsp;tablet</span><span class="size">820 × 1080</span></div>
+      <div class="tablet"><iframe src="index.html" title="tablet preview"></iframe></div>
+      <div class="notes">
+        <div class="nh">tablet layout shifts</div>
+        <ul>
+          <li>top nav drops "pricing" + "stories" but keeps actions</li>
+          <li>hero stacks but headline stays at display size</li>
+          <li>persona frame: 2-col (text + animation), secondary row below</li>
+          <li>pillars: 2-col grid, third spans full width</li>
+        </ul>
+      </div>
+    </div>
+    <div class="device">
+      <div class="label"><span><span class="corner"></span>&nbsp;&nbsp;desktop</span><span class="size">1240+ wide</span></div>
+      <div class="desktop">
+        <div class="chrome">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <div class="url">shiksha360.in</div>
+        </div>
+        <iframe src="index.html" title="desktop preview"></iframe>
+      </div>
+      <div class="notes">
+        <div class="nh">desktop layout</div>
+        <ul>
+          <li>full nav with all 5 links + sign-in + book a demo</li>
+          <li>hero: 2-column, large display, stacked preview cards floated right</li>
+          <li>persona frame: 3-column (text · animation · secondary)</li>
+          <li>pillars: 3-column equal grid</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=1320"/>
+<title>Shiksha360 — Staff Dashboard</title>
+<link rel="stylesheet" href="../../colors_and_type.css"/>
+<link rel="stylesheet" href="../_kit.css"/>
+<style>
+  body { background-color: var(--paper-craft); }
+</style>
+</head>
+<body>
+<div id="root" data-screen-label="Staff Dashboard"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="../_shared.jsx"></script>
+<script type="text/babel" src="../_dashboard_shell.jsx"></script>
+<script type="text/babel" src="StaffDashboard.jsx"></script>
+<script type="text/babel">
+  const App = () => {
+    const [period, setPeriod] = React.useState(2);
+    return (
+      <div className="app">
+        <Sidebar items={STAFF_NAV} persona="staff"/>
+        <Topbar title="today" subtitle="Ms. Iyer · Physics" persona="staff"/>
+        <main className="main">
+          <PeriodBar period={period} onChange={setPeriod}/>
+          <div className="grid-12">
+            <div style={{ gridColumn: 'span 8', display: 'flex', flexDirection: 'column', gap: 20 }}>
+              <AttendanceGrid/>
+              <GradingMatrix/>
+            </div>
+            <div style={{ gridColumn: 'span 4', display: 'flex', flexDirection: 'column', gap: 20 }}>
+              <Workflows/>
+              <QuickActions/>
+            </div>
+          </div>
+        </main>
+      </div>
+    );
+  };
+  ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+</body>
+</html>

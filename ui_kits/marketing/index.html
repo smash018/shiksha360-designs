@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5"/>
+<title>Shiksha360 — Marketing UI Kit</title>
+<link rel="stylesheet" href="../_kit.css"/>
+<link rel="stylesheet" href="marketing.css"/>
+</head>
+<body>
+<div id="root" data-screen-label="Marketing Landing"></div>
+
+<template id="__bundler_thumbnail" data-bg-color="#fafaf7">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#fafaf7"/>
+    <g transform="translate(440 280)">
+      <rect width="320" height="240" rx="12" fill="#1a1a1d"/>
+      <text x="160" y="150" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-weight="700" font-size="120" fill="#fafaf7" letter-spacing="-0.04em">s</text>
+      <circle cx="220" cy="180" r="14" fill="#fafaf7"/>
+    </g>
+    <text x="600" y="600" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-weight="700" font-size="48" fill="#1a1a1d" letter-spacing="-0.02em">shiksha<tspan fill="#6b6b73" font-weight="500">360</tspan></text>
+    <text x="600" y="650" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#6b6b73" letter-spacing="0.06em">one window · three perspectives</text>
+  </svg>
+</template>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="../_shared.jsx"></script>
+<script type="text/babel" src="MarketingSections.jsx"></script>
+<script type="text/babel">
+  const App = () => (
+    <div>
+      <MarketingTopNav />
+      <Hero />
+      <PersonaScroll />
+      <Pillars />
+      <Quote />
+      <Footer />
+    </div>
+  );
+  ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>

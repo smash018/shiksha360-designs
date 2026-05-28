@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--fg-3);
+  }
+  .input, .select, .textarea {
+    background: var(--paper-0);
+    border: 1px solid var(--ink-200);
+    border-radius: var(--r-md);
+    padding: 11px 14px;
+    font-family: var(--font-body); font-size: 14px;
+    color: var(--fg-1);
+    transition: border-color var(--t-fast) var(--ease), box-shadow var(--t-fast) var(--ease);
+    width: 100%; box-sizing: border-box;
+  }
+  .input::placeholder { color: var(--fg-4); }
+  .input:focus, .select:focus, .textarea:focus { outline: none; border-color: var(--accent-ink); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .input.focused { border-color: var(--accent-ink); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .input.error { border-color: var(--danger); }
+  .err { font-size: 11px; color: var(--danger); }
+  .help { font-size: 11px; color: var(--fg-3); }
+  .with-icon { position: relative; }
+  .with-icon .input { padding-left: 38px; }
+  .with-icon .ico { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--fg-3); }
+</style></head>
+<body>
+  <div class="field">
+    <label>student name</label>
+    <div class="with-icon">
+      <span class="ico">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+      </span>
+      <input class="input focused" value="Aanya Sharma" />
+    </div>
+  </div>
+  <div class="field">
+    <label>class · section</label>
+    <select class="select">
+      <option>Class IX-B</option>
+      <option>Class X-A</option>
+    </select>
+  </div>
+  <div class="field">
+    <label>roll number</label>
+    <input class="input" placeholder="e.g. 23" />
+    <span class="help">3-digit number, no leading zeros</span>
+  </div>
+  <div class="field">
+    <label>parent email</label>
+    <input class="input error" value="rohit.sharma@" />
+    <span class="err">please enter a complete email address</span>
+  </div>
+</body></html>

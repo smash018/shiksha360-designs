@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+  .row { gap: 16px; }
+  .m { flex: 1; background: var(--paper-0); border: 1px solid var(--ink-100); border-radius: var(--r-md); padding: 14px 16px; }
+  .m .nm { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); }
+  .m .v  { font-size: 16px; font-weight: 600; color: var(--fg-1); margin-top: 4px; letter-spacing: -0.01em; }
+  .m .role { font-size: 11px; color: var(--fg-3); margin-top: 2px; }
+  .track {
+    position: relative; height: 24px;
+    background: var(--ink-100); border-radius: 999px; overflow: hidden;
+    margin-top: 14px;
+  }
+  .ball {
+    position: absolute; top: 4px; width: 16px; height: 16px;
+    background: var(--accent-ink); border-radius: 999px;
+    animation: slide 2.4s var(--ease) infinite;
+  }
+  @keyframes slide {
+    0% { left: 4px; }
+    50% { left: calc(100% - 20px); }
+    100% { left: 4px; }
+  }
+  .caption { font-size: 11px; color: var(--fg-3); text-align: center; margin-top: 6px;}
+</style></head>
+<body>
+  <div class="row">
+    <div class="m"><div class="nm">t-fast</div><div class="v">160ms</div><div class="role">hover · color shifts</div></div>
+    <div class="m"><div class="nm">t-base</div><div class="v">240ms</div><div class="role">press · state shift</div></div>
+    <div class="m"><div class="nm">t-slow</div><div class="v">320ms</div><div class="role">layout · scrollytelling</div></div>
+    <div class="m"><div class="nm">t-page</div><div class="v">480ms</div><div class="role">route change</div></div>
+  </div>
+  <div class="track"><div class="ball"></div></div>
+  <div class="caption">cubic-bezier(0.22, 0.61, 0.36, 1) — smooth ease-in-out, no bounce</div>
+</body></html>

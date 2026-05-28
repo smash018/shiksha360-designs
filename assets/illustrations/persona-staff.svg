@@ -1,0 +1,24 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" fill="none">
+  <defs>
+    <pattern id="grainT" patternUnits="userSpaceOnUse" width="3" height="3">
+      <rect width="3" height="3" fill="#f6f5f0"></rect>
+      <circle cx="1" cy="1" r="0.3" fill="#1a1a1d" opacity="0.04"></circle>
+    </pattern>
+  </defs>
+  <rect width="240" height="280" rx="16" fill="url(#grainT)"></rect>
+  
+  <rect x="20" y="40" width="200" height="100" rx="4" fill="#2a2a30"></rect>
+  <line x1="40" y1="70" x2="180" y2="70" stroke="#d4d4d8" stroke-width="1.5" opacity="0.6"></line>
+  <line x1="40" y1="90" x2="160" y2="90" stroke="#d4d4d8" stroke-width="1.5" opacity="0.6"></line>
+  <line x1="40" y1="110" x2="170" y2="110" stroke="#d4d4d8" stroke-width="1.5" opacity="0.6"></line>
+  
+  <path d="M70 280 V210 Q70 165 120 165 Q170 165 170 210 V280 Z" fill="#1a1a1d"></path>
+  
+  <path d="M105 170 L120 190 L135 170" stroke="#fafaf7" stroke-width="2" fill="none"></path>
+  
+  <circle cx="120" cy="135" r="34" fill="#3a3a40"></circle>
+  <path d="M86 125 Q90 95 120 93 Q150 95 154 125 Q148 116 120 116 Q92 116 86 125 Z" fill="#1a1a1d"></path>
+  
+  <line x1="160" y1="200" x2="200" y2="180" stroke="#fafaf7" stroke-width="3" stroke-linecap="round"></line>
+</svg>

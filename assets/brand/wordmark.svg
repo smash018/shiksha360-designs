@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" fill="none">
+  
+  
+  <g transform="translate(8 14)">
+    <rect x="0" y="0" width="52" height="52" rx="4" fill="#1a1a1d"></rect>
+    <text x="26" y="35" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-weight="700" font-size="22" fill="#fafaf7" letter-spacing="-0.02em">s</text>
+    <circle cx="38" cy="42" r="3" fill="#fafaf7"></circle>
+  </g>
+  
+  <text x="76" y="52" class="word" font-size="34" fill="#1a1a1d">shiksha</text>
+  <text x="232" y="52" class="num" font-size="34" fill="#6b6b73">360</text>
+</svg>

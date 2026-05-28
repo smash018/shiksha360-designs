@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; }
+  .row { gap: 16px; }
+  .swatch {
+    flex: 1; height: 200px;
+    border: 1px solid var(--ink-200);
+    position: relative; overflow: hidden;
+    border-radius: 3px;
+  }
+  .s1 {
+    background-color: #fafaf7;
+    background-image:
+      linear-gradient(to right, rgba(26,26,29,0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(26,26,29,0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .s2 {
+    background-color: #f7f8fa;
+    background-image:
+      linear-gradient(to right, rgba(26,26,29,0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(26,26,29,0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .s3 {
+    background-color: #f6f5f0;
+    background-image:
+      linear-gradient(to right, rgba(26,26,29,0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(26,26,29,0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .label {
+    position: absolute; left: 12px; bottom: 10px;
+    font-size: 10px; font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--fg-3);
+    background: var(--paper-0); padding: 4px 8px; border-radius: 2px;
+  }
+  .meta {
+    font-family: var(--font-mono); font-size: 10px;
+    color: var(--fg-3); padding-top: 8px;
+  }
+</style></head>
+<body>
+  <div class="row">
+    <div class="swatch s1"><div class="label">student · paper-warm</div></div>
+    <div class="swatch s2"><div class="label">parent · paper-cool</div></div>
+    <div class="swatch s3"><div class="label">staff · paper-craft</div></div>
+  </div>
+  <div class="meta">40 × 40 grid · 1px lines · rgba(26,26,29,0.05) · applied to body of every surface</div>
+</body></html>

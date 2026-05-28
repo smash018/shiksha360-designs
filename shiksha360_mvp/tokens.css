@@ -1,0 +1,186 @@
+/* =================================================================
+   Shiksha360 — Unified Design Tokens (per spec §1)
+   Used across Parent App, Teacher App, and ERP.
+   ================================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* Warm neutral scale */
+  --n0:   #FDFCF8;
+  --n50:  #F7F5EF;
+  --n100: #EFECE3;
+  --n150: #E6E2D8;
+  --n200: #D9D5C9;
+  --n300: #C2BDB0;
+  --n400: #A09890;
+  --n500: #7D746B;
+  --n600: #5C544C;
+  --n700: #3D3731;
+  --n800: #2A2420;
+  --n900: #1A1512;
+
+  /* Brand — muted forest */
+  --brand:    #3D5636;
+  --brand-lt: #EBF2E8;
+  --brand-tx: #2C4228;
+  --brand-dk: #2A3D26;
+
+  /* Semantic — danger */
+  --d-bg: #FFF3F2;
+  --d-bd: #F5C5C2;
+  --d-tx: #8B1A1A;
+  --d-ic: #C4453A;
+
+  /* Semantic — warning */
+  --w-bg: #FFF8ED;
+  --w-bd: #F5D99A;
+  --w-tx: #7A4A00;
+  --w-ic: #D4890A;
+
+  /* Semantic — success */
+  --s-bg: #F3FAF3;
+  --s-bd: #B8DDB8;
+  --s-tx: #1A5C1A;
+  --s-ic: #3D8B37;
+
+  /* Semantic — info */
+  --i-bg: #F2F5FA;
+  --i-bd: #BAC8DE;
+  --i-tx: #1E3A5F;
+  --i-ic: #4A6FA5;
+
+  /* Semantic — locked */
+  --l-bg: #F5F3FF;
+  --l-bd: #C8C0E8;
+  --l-tx: #2D2060;
+  --l-ic: #5A4DB5;
+
+  /* Type families */
+  --f-display: 'Instrument Serif', 'Georgia', serif;
+  --f-body:    'DM Sans', system-ui, sans-serif;
+  --f-mono:    'JetBrains Mono', 'IBM Plex Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--n0); color: var(--n900); font-family: var(--f-body); -webkit-font-smoothing: antialiased; }
+
+/* ---- Common helpers ---- */
+.eyebrow {
+  font-size: 10px; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--n500);
+}
+.eyebrow-mono { font-family: var(--f-mono); font-weight: 500; }
+.h-disp { font-family: var(--f-display); font-weight: 400; letter-spacing: -0.01em; }
+.mono { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.divider { height: 1px; background: var(--n200); margin: 0; border: 0; }
+
+/* ---- Surface-scoped scales (apply via .surface-parent etc on a wrapper) ---- */
+.surface-parent  { --radius: 4px; --row-h: 64px; --pad: 20px; --type-title: 24px; --type-section: 18px; --type-body: 15px; --type-cap: 13px; }
+.surface-teacher { --radius: 3px; --row-h: 48px; --pad: 14px; --type-title: 20px; --type-section: 15px; --type-body: 14px; --type-cap: 12px; }
+.surface-erp     { --radius: 2px; --row-h: 36px; --pad: 12px; --type-title: 22px; --type-section: 15px; --type-body: 13px; --type-cap: 11px; }
+
+/* ---- Alert card pattern (§1.7) ---- */
+.alert      { padding: 10px 14px; border-radius: 0 var(--radius) var(--radius) 0; border: 0.5px solid; border-left-width: 2.5px; display: flex; gap: 10px; align-items: flex-start; }
+.alert-d    { background: var(--d-bg); border-color: var(--d-bd); border-left-color: var(--d-ic); color: var(--d-tx); }
+.alert-w    { background: var(--w-bg); border-color: var(--w-bd); border-left-color: var(--w-ic); color: var(--w-tx); }
+.alert-s    { background: var(--s-bg); border-color: var(--s-bd); border-left-color: var(--s-ic); color: var(--s-tx); }
+.alert-i    { background: var(--i-bg); border-color: var(--i-bd); border-left-color: var(--i-ic); color: var(--i-tx); }
+.alert-l    { background: var(--l-bg); border-color: var(--l-bd); border-left-color: var(--l-ic); color: var(--l-tx); }
+
+/* ---- Progress (§1.8) ---- */
+.bar-track { height: 4px; border-radius: 4px; background: var(--n200); overflow: hidden; }
+.bar-fill  { height: 100%; background: var(--brand); }
+.bar-fill.warn { background: var(--w-ic); }
+.bar-fill.crit { background: var(--d-ic); }
+
+/* ---- Badges (icon + label + color) ---- */
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: var(--radius); font-size: 11px; font-weight: 600; line-height: 1.4; border: 0.5px solid; }
+.badge-d { background: var(--d-bg); border-color: var(--d-bd); color: var(--d-tx); }
+.badge-w { background: var(--w-bg); border-color: var(--w-bd); color: var(--w-tx); }
+.badge-s { background: var(--s-bg); border-color: var(--s-bd); color: var(--s-tx); }
+.badge-i { background: var(--i-bg); border-color: var(--i-bd); color: var(--i-tx); }
+.badge-l { background: var(--l-bg); border-color: var(--l-bd); color: var(--l-tx); }
+.badge-n { background: var(--n100); border-color: var(--n200); color: var(--n700); }
+
+/* ---- Card surface ---- */
+.card { background: var(--n0); border: 1px solid var(--n200); border-radius: var(--radius); }
+.card-flat { background: var(--n100); border-radius: var(--radius); }
+
+/* ---- Input ---- */
+.input {
+  width: 100%; padding: 10px 12px; background: var(--n150);
+  border: 1px solid var(--n200); border-radius: var(--radius);
+  font-family: var(--f-body); font-size: 14px; color: var(--n900);
+  outline: none;
+}
+.input:focus { border-color: var(--n300); }
+
+/* ---- ERP-specific table ---- */
+.tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
+.tbl th {
+  text-align: left; padding: 10px 12px; font-size: 11px; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--n500);
+  background: var(--n50); border-bottom: 1px solid var(--n200);
+}
+.tbl td { padding: 10px 12px; border-bottom: 1px solid var(--n100); vertical-align: middle; }
+.tbl tr:hover td { background: var(--n50); }
+
+/* ---- NeoPop-inspired Plunk button (chunky 3D edges) ----
+   The "face" sits on top; right + bottom are skewed pseudo-edges to mimic
+   isometric extrusion. Used sparingly on hero CTAs only. */
+.plunk {
+  position: relative; display: inline-flex; padding: 0;
+  background: transparent; border: 0; cursor: pointer;
+  font-family: var(--f-body); -webkit-tap-highlight-color: transparent;
+  transition: transform 0.12s ease;
+}
+.plunk:active { transform: translate(2px, 2px); }
+.plunk-face {
+  position: relative; z-index: 2; padding: 14px 22px;
+  background: var(--brand); color: var(--n0);
+  font-weight: 600; font-size: 15px; letter-spacing: 0.01em;
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid var(--brand-dk);
+  border-radius: 0;
+}
+.plunk::before, .plunk::after { content: ''; position: absolute; background: var(--brand-dk); transform-origin: 0 0; }
+.plunk::before { /* right edge */ right: -5px; top: 2.5px; height: calc(100% - 5px); width: 5px; transform: skewY(45deg); }
+.plunk::after  { /* bottom edge */ bottom: -5px; left: 2.5px; width: calc(100% - 5px); height: 5px; transform: skewX(45deg); }
+.plunk-full { display: flex; width: 100%; }
+.plunk-full .plunk-face { width: 100%; justify-content: center; }
+.plunk-sm .plunk-face { padding: 10px 16px; font-size: 13px; }
+.plunk-dark .plunk-face { background: var(--n900); border-color: var(--n800); }
+.plunk-dark::before, .plunk-dark::after { background: var(--n800); }
+.plunk-ghost .plunk-face { background: var(--n0); color: var(--n900); border: 1px solid var(--n300); }
+.plunk-ghost::before, .plunk-ghost::after { background: var(--n400); }
+
+/* ---- NeoPop-inspired plunk card (used on Parent dashboard hero) ---- */
+.plunk-card {
+  position: relative; background: var(--n0); border: 1px solid var(--n300);
+  padding: 18px 20px; border-radius: 4px;
+}
+.plunk-card::before { content: ''; position: absolute; right: -4px; top: 2px; height: calc(100% - 4px); width: 4px; background: var(--n300); transform-origin: 0 0; transform: skewY(45deg); }
+.plunk-card::after  { content: ''; position: absolute; bottom: -4px; left: 2px; width: calc(100% - 4px); height: 4px; background: var(--n300); transform-origin: 0 0; transform: skewX(45deg); }
+
+/* ---- ERP shell shorthands ---- */
+.erp-sidebar-item {
+  display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 18px;
+  color: var(--n500); font-size: 13px; cursor: pointer;
+  border-left: 2.5px solid transparent;
+}
+.erp-sidebar-item:hover { background: var(--n50); color: var(--n800); }
+.erp-sidebar-item.active {
+  border-left-color: var(--brand);
+  background: var(--brand-lt);
+  color: var(--brand-tx); font-weight: 600;
+}
+.erp-sidebar-item.active svg { color: var(--brand); }
+
+/* ---- Skeleton shimmer ---- */
+@keyframes shimmer { 0% { background-position: -200px 0 } 100% { background-position: 200px 0 } }
+.skel { background: linear-gradient(90deg, var(--n100) 0%, var(--n150) 50%, var(--n100) 100%); background-size: 400px 100%; animation: shimmer 1.5s infinite linear; }
+
+/* ---- Tap state ---- */
+.tap { transition: background 0.12s ease, transform 0.12s ease; cursor: pointer; }
+.tap:active { transform: scale(0.985); }

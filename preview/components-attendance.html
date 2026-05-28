@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 20px; }
+  .grid {
+    background: var(--paper-0);
+    border-radius: var(--r-md);
+    border: 1px solid var(--ink-100);
+    padding: 16px;
+    overflow: hidden;
+  }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px 6px; text-align: center; font-size: 12px; }
+  th { font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); padding-bottom: 12px; }
+  td.nm { text-align: left; font-weight: 600; color: var(--fg-1); font-family: var(--font-body); width: 140px; padding-left: 4px; padding-right: 12px;}
+  td.cell { padding: 0;}
+  .mark {
+    width: 26px; height: 26px; border-radius: var(--r-sm);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-weight: 600; font-size: 11px;
+  }
+  .p { background: var(--success-soft); color: var(--success); }
+  .a { background: var(--danger-soft); color: var(--danger); }
+  .l { background: var(--warning-soft); color: var(--warning); }
+  .h { background: var(--ink-100); color: var(--fg-3); }
+  .legend { display: flex; gap: 14px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--ink-100); font-size: 11px; color: var(--fg-3); align-items: center; }
+  .legend .item { display: flex; align-items: center; gap: 6px;}
+</style></head>
+<body>
+  <div class="grid">
+    <table>
+      <thead><tr><th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">Aanya Sharma</td>
+          <td><span class="mark p">P</span></td><td><span class="mark p">P</span></td><td><span class="mark p">P</span></td><td><span class="mark l">L</span></td><td><span class="mark p">P</span></td><td><span class="mark h">H</span></td></tr>
+        <tr><td class="nm">Arjun Mehta</td>
+          <td><span class="mark p">P</span></td><td><span class="mark a">A</span></td><td><span class="mark a">A</span></td><td><span class="mark p">P</span></td><td><span class="mark p">P</span></td><td><span class="mark h">H</span></td></tr>
+        <tr><td class="nm">Diya Krishnan</td>
+          <td><span class="mark p">P</span></td><td><span class="mark p">P</span></td><td><span class="mark p">P</span></td><td><span class="mark p">P</span></td><td><span class="mark p">P</span></td><td><span class="mark h">H</span></td></tr>
+        <tr><td class="nm">Ishaan Khanna</td>
+          <td><span class="mark l">L</span></td><td><span class="mark p">P</span></td><td><span class="mark p">P</span></td><td><span class="mark p">P</span></td><td><span class="mark a">A</span></td><td><span class="mark h">H</span></td></tr>
+      </tbody>
+    </table>
+    <div class="legend">
+      <div class="item"><span class="mark p" style="width:14px;height:14px">P</span> Present</div>
+      <div class="item"><span class="mark a" style="width:14px;height:14px">A</span> Absent</div>
+      <div class="item"><span class="mark l" style="width:14px;height:14px">L</span> Late</div>
+      <div class="item"><span class="mark h" style="width:14px;height:14px">H</span> Holiday</div>
+    </div>
+  </div>
+</body></html>

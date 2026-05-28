@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 32px; background: var(--paper-50); }
+  .row { gap: 24px; align-items: flex-end; }
+  .e { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .e .card {
+    width: 100%; height: 88px;
+    background: var(--paper-0);
+    border-radius: var(--r-md);
+  }
+  .e .nm { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); }
+  .e .role { font-size: 11px; color: var(--fg-1); font-weight: 500; }
+  .e1 .card { box-shadow: var(--shadow-1); }
+  .e2 .card { box-shadow: var(--shadow-2); }
+  .e3 .card { box-shadow: var(--shadow-3); }
+</style></head>
+<body>
+  <div class="row">
+    <div class="e e1"><div class="card"></div><div class="role">resting</div><div class="nm">shadow-1</div></div>
+    <div class="e e2"><div class="card"></div><div class="role">hover · dropdown</div><div class="nm">shadow-2</div></div>
+    <div class="e e3"><div class="card"></div><div class="role">modal</div><div class="nm">shadow-3</div></div>
+  </div>
+</body></html>

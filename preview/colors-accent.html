@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 28px; display: flex; flex-direction: column; gap: 18px; }
+  .pair { display: flex; gap: 18px; align-items: stretch; }
+  .accent-card {
+    flex: 1;
+    background: #1f3a5f;
+    color: #fff;
+    padding: 20px 24px;
+    border-radius: var(--r-md);
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .accent-card .nm { font-family: var(--font-display); font-size: 18px; font-weight: 600; }
+  .accent-card .hx { font-family: var(--font-mono); font-size: 11px; opacity: 0.7; }
+  .accent-card .role { font-size: 11px; opacity: 0.75; margin-top: 4px; }
+  .soft-card {
+    flex: 1; background: var(--accent-soft); padding: 20px 24px;
+    border-radius: var(--r-md);
+    display: flex; flex-direction: column; gap: 6px;
+    border: 1px solid #d4dde8;
+  }
+  .soft-card .nm { font-family: var(--font-display); font-size: 18px; font-weight: 600; color: var(--accent-ink); }
+  .soft-card .hx { font-family: var(--font-mono); font-size: 11px; color: var(--accent-ink); opacity: 0.7; }
+  .soft-card .role { font-size: 11px; color: var(--accent-ink); opacity: 0.85; margin-top: 4px; }
+  .usage { display: flex; gap: 10px; align-items: center; padding: 12px 16px; border-radius: var(--r-md); background: var(--paper-0); border: 1px solid var(--ink-100); }
+  .usage a { color: #1f3a5f; font-weight: 500; }
+  .usage .focus-ring { padding: 6px 14px; border-radius: 3px; background: #fff; border: 1px solid #d4d4d8; box-shadow: 0 0 0 2px #fafaf7, 0 0 0 4px #1f3a5f; font-size: 13px; font-weight: 500; }
+</style></head>
+<body>
+  <div class="pair">
+    <div class="accent-card">
+      <div class="nm">accent-ink</div>
+      <div class="hx">#1F3A5F</div>
+      <div class="role">links · focus rings · single accent</div>
+    </div>
+    <div class="soft-card">
+      <div class="nm">accent-soft</div>
+      <div class="hx">#E8EDF3</div>
+      <div class="role">selection · subtle highlight bg</div>
+    </div>
+  </div>
+  <div class="usage">
+    <span style="font-size:13px; color: var(--fg-2)">Used as:</span>
+    <a href="#">view this week's report →</a>
+    <span style="font-size:13px; color: var(--fg-3)">·</span>
+    <div class="focus-ring">focused button</div>
+  </div>
+</body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; display:flex; flex-direction:column; gap: 12px; }
+  table { width: 100%; border-collapse: collapse; background: var(--paper-0); border: 1px solid var(--ink-100); border-radius: var(--r-md); overflow: hidden; }
+  th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--ink-100); font-size: 13px; }
+  th { font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg-3); background: var(--paper-50);}
+  td.num { font-variant-numeric: tabular-nums; font-family: var(--font-body); font-weight:500; color: var(--fg-1); }
+  td.score { font-family: var(--font-display); font-weight:600; font-size: 15px; color: var(--fg-1); font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: none; }
+  .pos { color: #2f8b5c; font-size: 11px; }
+  .neg { color: #b3402e; font-size: 11px; }
+</style></head>
+<body>
+  <table>
+    <thead><tr><th>Subject</th><th>Mid-term</th><th>Final</th><th>Total</th><th>Trend</th></tr></thead>
+    <tbody>
+      <tr><td>Physics</td><td class="num">42 / 50</td><td class="num">86 / 100</td><td class="score">82%</td><td class="pos">↑ 4.2</td></tr>
+      <tr><td>Mathematics</td><td class="num">47 / 50</td><td class="num">91 / 100</td><td class="score">90%</td><td class="pos">↑ 1.8</td></tr>
+      <tr><td>Hindi</td><td class="num">38 / 50</td><td class="num">79 / 100</td><td class="score">76%</td><td class="neg">↓ 2.1</td></tr>
+      <tr><td>Social Studies</td><td class="num">44 / 50</td><td class="num">88 / 100</td><td class="score">85%</td><td class="pos">↑ 3.0</td></tr>
+    </tbody>
+  </table>
+</body></html>

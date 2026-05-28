@@ -1,0 +1,53 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; display:flex; flex-direction:column; gap: 14px; }
+  .row { gap: 8px; flex-wrap: wrap; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 4px 10px; border-radius: 999px;
+    font-size: 11px; font-weight: 600;
+    font-family: var(--font-body);
+  }
+  .dot { width: 6px; height: 6px; border-radius: 999px; }
+  .tag {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 10px; border-radius: 3px;
+    font-size: 12px; font-weight: 500;
+    background: var(--ink-100); color: var(--ink-700);
+  }
+  .tag.outline { background: var(--paper-0); border: 1px solid var(--ink-200); }
+  .chip {
+    padding: 6px 14px; border-radius: 999px;
+    border: 1px solid var(--ink-200); background: var(--paper-0);
+    font-size: 13px; font-weight: 500; color: var(--fg-2);
+    transition: all var(--t-fast) var(--ease);
+  }
+  .chip.active { background: var(--ink-900); color: var(--fg-inv); border-color: var(--ink-900); }
+  .lbl { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); }
+</style></head>
+<body>
+  <div class="lbl">status pills · semantic</div>
+  <div class="row">
+    <span class="pill" style="background:#e6f1ea; color:#2f8b5c"><span class="dot" style="background:#2f8b5c"></span>submitted</span>
+    <span class="pill" style="background:#f7eedf; color:#b07628"><span class="dot" style="background:#b07628"></span>due soon</span>
+    <span class="pill" style="background:#f5e4e0; color:#b3402e"><span class="dot" style="background:#b3402e"></span>overdue</span>
+    <span class="pill" style="background:#e6ecf5; color:#2f5aa3"><span class="dot" style="background:#2f5aa3"></span>new</span>
+    <span class="pill" style="background:var(--ink-100); color:var(--ink-700)">draft</span>
+  </div>
+  <div class="lbl" style="margin-top:8px">tags · metadata</div>
+  <div class="row">
+    <span class="tag">Physics</span>
+    <span class="tag">Class IX-B</span>
+    <span class="tag outline">Period 3</span>
+    <span class="tag outline">Lab notebook</span>
+  </div>
+  <div class="lbl" style="margin-top:8px">filter chips · interactive</div>
+  <div class="row">
+    <span class="chip active">all</span>
+    <span class="chip">homework</span>
+    <span class="chip">tests</span>
+    <span class="chip">notes</span>
+    <span class="chip">fees</span>
+  </div>
+</body></html>

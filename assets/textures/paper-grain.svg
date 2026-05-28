@@ -1,0 +1,11 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="n">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"></feTurbulence>
+      <feColorMatrix values="0 0 0 0 0.1&#xA;                             0 0 0 0 0.1&#xA;                             0 0 0 0 0.12&#xA;                             0 0 0 0.06 0"></feColorMatrix>
+    </filter>
+  </defs>
+  <rect width="200" height="200" fill="#fafaf7"></rect>
+  <rect width="200" height="200" filter="url(#n)"></rect>
+</svg>

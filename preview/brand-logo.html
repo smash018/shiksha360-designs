@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 28px; background: var(--paper-50); display: flex; flex-direction: column; gap: 16px; align-items: center; }
+  .brand { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+  .logo {
+    display: flex; align-items: center; gap: 12px;
+  }
+  .mono {
+    width: 60px; height: 60px; border-radius: 6px;
+    background: var(--ink-900); color: var(--paper-50);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-weight: 700; font-size: 28px;
+    letter-spacing: -0.02em; position: relative;
+  }
+  .mono::after { content: ''; position: absolute; right: 12px; bottom: 12px; width: 6px; height: 6px; background: var(--paper-50); border-radius: 999px; }
+  .wm {
+    font-family: var(--font-display); font-size: 36px; font-weight: 700;
+    letter-spacing: -0.02em; color: var(--ink-900);
+  }
+  .wm .num { color: var(--ink-500); font-weight: 500; }
+  .tag {
+    font-size: 11px; color: var(--fg-3); letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .row { display: flex; gap: 24px; align-items: center; }
+  .small {
+    width: 32px; height: 32px; border-radius: 3px;
+    background: var(--ink-900); color: var(--paper-50);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-weight: 700; font-size: 14px;
+    position: relative;
+  }
+  .small::after { content: ''; position: absolute; right: 6px; bottom: 6px; width: 3px; height: 3px; background: var(--paper-50); border-radius: 999px; }
+  .inv {
+    width: 32px; height: 32px; border-radius: 3px;
+    background: var(--ink-900); color: var(--paper-50);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-weight: 700; font-size: 14px;
+  }
+  .on-dark { background: var(--ink-900); padding: 8px 16px; border-radius: 4px;}
+  .on-dark .small { background: var(--paper-50); color: var(--ink-900); }
+  .on-dark .small::after { background: var(--ink-900);}
+  .on-dark .wm { color: var(--paper-50); font-size: 16px;}
+  .on-dark .wm .num { color: var(--ink-300); }
+  .lockup { display: flex; align-items: center; gap: 8px;}
+</style></head>
+<body>
+  <div class="brand">
+    <div class="logo">
+      <div class="mono">s</div>
+      <div class="wm">shiksha<span class="num">360</span></div>
+    </div>
+    <div class="tag">primary lockup · always lowercase</div>
+  </div>
+  <div class="row" style="margin-top: 8px">
+    <div class="lockup"><div class="small">s</div><div class="wm" style="font-size:16px">shiksha<span class="num">360</span></div></div>
+    <div class="on-dark"><div class="lockup"><div class="small">s</div><div class="wm">shiksha<span class="num">360</span></div></div></div>
+    <div class="small" title="favicon · 32px"></div>
+  </div>
+</body></html>

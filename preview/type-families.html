@@ -1,0 +1,45 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; }
+  .families { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .fam {
+    padding: 20px; border-radius: var(--r-md);
+    background: var(--paper-0); border: 1px solid var(--ink-100);
+  }
+  .fam .label { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 8px;}
+  .fam .name { font-size: 22px; font-weight: 600; color: var(--fg-1); margin-bottom: 12px; letter-spacing: -0.01em; }
+  .fam .role { font-size: 12px; color: var(--fg-3); margin-bottom: 14px; }
+  .fam .glyph { font-size: 64px; line-height: 1; letter-spacing: -0.04em; color: var(--fg-1); }
+  .fam .weights { display: flex; gap: 14px; margin-top: 14px; font-size: 14px; align-items: baseline; color: var(--fg-2); }
+  .fam .weights span { letter-spacing: -0.01em; }
+</style></head>
+<body>
+  <div class="families">
+    <div class="fam">
+      <div class="label">display + headings</div>
+      <div class="name" style="font-family:var(--font-display); font-weight:600">Plus Jakarta Sans</div>
+      <div class="role">soft geometric sans · modern · academic trust</div>
+      <div class="glyph" style="font-family:var(--font-display); font-weight:700">Aa Bb 0—9</div>
+      <div class="weights" style="font-family:var(--font-display)">
+        <span style="font-weight:400">400</span>
+        <span style="font-weight:500">500</span>
+        <span style="font-weight:600">600</span>
+        <span style="font-weight:700">700</span>
+        <span style="font-weight:800">800</span>
+      </div>
+    </div>
+    <div class="fam">
+      <div class="label">body + data</div>
+      <div class="name" style="font-family:var(--font-body); font-weight:600">Inter</div>
+      <div class="role">highly readable · tabular numerals · dense data</div>
+      <div class="glyph" style="font-family:var(--font-body); font-weight:500">Aa Bb 0—9</div>
+      <div class="weights" style="font-family:var(--font-body)">
+        <span style="font-weight:400">400</span>
+        <span style="font-weight:500">500</span>
+        <span style="font-weight:600">600</span>
+        <span style="font-weight:700">700</span>
+      </div>
+    </div>
+  </div>
+</body></html>

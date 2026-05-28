@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 24px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .sem {
+    display: flex; align-items: center; gap: 14px;
+    padding: 14px 16px;
+    border-radius: var(--r-md);
+    border: 1px solid var(--ink-100);
+    background: var(--paper-0);
+  }
+  .dot { width: 14px; height: 14px; border-radius: 999px; flex-shrink: 0; }
+  .info { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+  .nm { font-size: 13px; font-weight: 600; color: var(--fg-1); }
+  .hx { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); }
+  .pill { padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+</style></head>
+<body>
+  <div class="grid">
+    <div class="sem">
+      <div class="dot" style="background:#2f8b5c"></div>
+      <div class="info"><div class="nm">success</div><div class="hx">#2F8B5C · #E6F1EA</div></div>
+      <div class="pill" style="background:#e6f1ea; color:#2f8b5c">submitted</div>
+    </div>
+    <div class="sem">
+      <div class="dot" style="background:#b07628"></div>
+      <div class="info"><div class="nm">warning</div><div class="hx">#B07628 · #F7EEDF</div></div>
+      <div class="pill" style="background:#f7eedf; color:#b07628">due soon</div>
+    </div>
+    <div class="sem">
+      <div class="dot" style="background:#b3402e"></div>
+      <div class="info"><div class="nm">danger</div><div class="hx">#B3402E · #F5E4E0</div></div>
+      <div class="pill" style="background:#f5e4e0; color:#b3402e">overdue</div>
+    </div>
+    <div class="sem">
+      <div class="dot" style="background:#2f5aa3"></div>
+      <div class="info"><div class="nm">info</div><div class="hx">#2F5AA3 · #E6ECF5</div></div>
+      <div class="pill" style="background:#e6ecf5; color:#2f5aa3">new</div>
+    </div>
+  </div>
+</body></html>

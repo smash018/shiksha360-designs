@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+  body { padding: 28px; display: flex; flex-direction: column; gap: 16px; }
+  .row { gap: 12px; align-items: center; }
+  .btn {
+    font-family: var(--font-display); font-weight: 600; font-size: 14px;
+    padding: 11px 20px; border-radius: var(--r-md);
+    border: 1px solid transparent; cursor: pointer;
+    transition: background var(--t-fast) var(--ease), box-shadow var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+    display: inline-flex; align-items: center; gap: 8px;
+    letter-spacing: -0.005em;
+  }
+  .primary { background: var(--ink-900); color: var(--fg-inv); }
+  .secondary { background: var(--paper-0); color: var(--ink-900); border-color: var(--ink-900); }
+  .ghost { background: transparent; color: var(--ink-900); }
+  .disabled { background: var(--ink-100); color: var(--ink-300); cursor: not-allowed; border-color: transparent; }
+  .lbl { width: 70px; font-size: 11px; color: var(--fg-3); font-family: var(--font-mono); }
+  .arrow { font-family: var(--font-body); }
+</style></head>
+<body>
+  <div class="row"><div class="lbl">primary</div>
+    <button class="btn primary">view today's plan</button>
+    <button class="btn primary">submit <span class="arrow">→</span></button>
+    <button class="btn primary" style="padding:8px 14px; font-size:13px">small</button>
+  </div>
+  <div class="row"><div class="lbl">secondary</div>
+    <button class="btn secondary">cancel</button>
+    <button class="btn secondary">download report</button>
+    <button class="btn secondary" style="padding:8px 14px; font-size:13px">small</button>
+  </div>
+  <div class="row"><div class="lbl">ghost</div>
+    <button class="btn ghost">remind me later</button>
+    <button class="btn ghost">view all 12</button>
+  </div>
+  <div class="row"><div class="lbl">disabled</div>
+    <button class="btn primary disabled">submit</button>
+    <button class="btn secondary disabled">download</button>
+  </div>
+</body></html>
